@@ -1,10 +1,16 @@
-background-color: lightblue;
-color: black;
-color: grey;
-font-family: Times New Roman, sans-serif;
-margin: 20px;
-padding: 12px;
-#header {
-    background-color: white;
-    color: grey;
+body {
+    background-color: lightblue;
+    font-family: Times, sans-serif;
+    padding: 10px;
 }
+
+
+p {
+    margin: 20px;
+}
+
+.reverse {
+    background-color: white;
+    color: lightgreen;
+    padding: 5px;
+} 
