@@ -1,0 +1,10 @@
+background-color: lightblue;
+color: black;
+color: grey;
+font-family: Times New Roman, sans-serif;
+margin: 20px;
+padding: 12px;
+#header {
+    background-color: white;
+    color: grey;
+}
